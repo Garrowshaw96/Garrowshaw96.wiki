@@ -1,1 +1,1 @@
-Homepage.
+Welcome to the wiki for Project Ransack. You can find the initial game design document [here](https://docs.google.com/document/d/1L7ZHqUJwPH3c7cAhKx0jG7idWQp_0lYHdJNJg9MyQII/edit?tab=t.0#heading=h.lrahpaz85a2w), and further information in the sidebar of this page.
