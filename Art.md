@@ -1,1 +1,0 @@
-Organised notes on the subject of Art for Project Ransack.
