@@ -1,3 +1,5 @@
+### [[Home]]
+
 ### Art
 * [[Art Style]]
 * [[Rendering]]
