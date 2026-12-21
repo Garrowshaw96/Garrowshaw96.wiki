@@ -11,6 +11,7 @@
 * [[Game Design]]
 * [[Level Design]]
 * [[Narrative Design]]
+* [[Controls]]
 
 ### Technology
 * [[Mechanical Implementation]]
